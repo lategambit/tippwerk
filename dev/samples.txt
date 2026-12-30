@@ -1,0 +1,370 @@
+Tippwerk: je Lektion ein Beispieltext (erzeugt von dev/test-logic.mjs)
+
+u00-1  info      "Grundstellung"  [34 / 30 Zeichen, Ziel 0 APM]
+  asdf jklö asdf jklö asdf jklö asdf
+
+u01-1  intro     "Neu: F und J"  [53 / 50 Zeichen, Ziel 32 APM]
+  fff jjj fff jfj fj jjj fj fjfj fff jf fj fjfj fff jjj
+
+u01-2  drill     "Übung: F und J"  [70 / 70 Zeichen, Ziel 36 APM]
+  ffjj jj ff jjf jff ff jj fjf ff fjf ff jjfj fj ffj ff ffj ffjj ffj fff
+
+u01-3  combo     "Kombinationen"  [91 / 90 Zeichen, Ziel 40 APM]
+  fjf jf fj jfj fjf fj jf jfj fj jf fjf fj jf jfj fj jf fjf fj jfj jf fjf fj jf fjf fj jfj jf
+
+u01-4  test      "Test"  [180 / 180 Zeichen, Ziel 40 APM]
+  jf fj fjf jf jj fj jfjj jfj fj jjf jf fj jjf ffj fj jj jfj fj jf fjf fj jfj fjf jf fff jfj fj jf fjf fj jfj jf fj jfj jjf jjj jf fj fjf jf fj fjf jjj jf fj jfj fjf jf fj jjj fjf jf
+
+u02-1  intro     "Neu: D und K"  [50 / 50 Zeichen, Ziel 36 APM]
+  ddd kkk kdkd kjk fdf jkj dfd kdk fddf jkkj dkd jkj
+
+u02-2  drill     "Übung: D und K"  [72 / 70 Zeichen, Ziel 41 APM]
+  ffdd dfff kk fddd jkj fkk fdk jkj jfd dkf kfjj ffkj kkf kdk kf jfkd fkfk
+
+u02-3  combo     "Kombinationen"  [91 / 90 Zeichen, Ziel 45 APM]
+  jfj jkf jf fjf kjk fkf fj kd jkd jfj kf jk djd jdk fjk fj jdj fjf jk fk dfj df kf jf kfk dk
+
+u02-4  test      "Test"  [180 / 180 Zeichen, Ziel 45 APM]
+  dfk dk jfj kd jd kkfk fdj fjf kdd kj fkf fdd fffk fjf jk djk fkd jkj kj dkj jk dkk jfk kjf fkdj fj fjd ddf fkf df dfd kkj dkf kjf dk fj fdk jfd kkkd fdf df jk kff fjf jdj kd fkd jk
+
+u03-1  intro     "Neu: S und L"  [50 / 50 Zeichen, Ziel 40 APM]
+  sss lll fssf jlj fssf jlj lsls slsl sl lsl sl jllj
+
+u03-2  drill     "Übung: S und L"  [70 / 70 Zeichen, Ziel 45 APM]
+  lkll llss kld jsls fsf sdls ss jss sj kssj sj ld kssd sdk dkdl sfs ssl
+
+u03-3  combo     "Kombinationen"  [91 / 90 Zeichen, Ziel 50 APM]
+  djd dk ks jd jfs kfl jsj kjk df lkj sdf fjl sk dl lsj dj dsf fl jks sd lsf dj lf sdj jsk fd
+
+u03-4  test      "Test"  [182 / 180 Zeichen, Ziel 50 APM]
+  sf sdlf lj kfk lsjs jjss lsjf kl lf jdj jl sfs ll dsjs sk ljd skkd lf flss sfk dsj jfs dsl fk kll fsk djl fd sk fdf kj sk ldl lk sj dkf ldj lks sl ljs kjs sd fjf kdf sls jf fssj sjll
+
+u04-1  intro     "Neu: A und Ö"  [50 / 50 Zeichen, Ziel 44 APM]
+  aaa ööö öaöa öjö aöa aöaö afa öaö aaa öa faf öa aö
+
+u04-2  drill     "Übung: A und Ö"  [72 / 70 Zeichen, Ziel 50 APM]
+  aj daö sös aj löj faf kak afa kaj al aj ja aala föö dö aa ad öös sa skaa
+
+u04-3  combo     "Silben"  [90 / 90 Zeichen, Ziel 55 APM]
+  ll aa fa ad salsa as fl la ff ll dass aal sa fl as skala sa al ss öl ka ös all la ss al ff
+
+u04-4  words     "Wörter"  [112 / 110 Zeichen, Ziel 55 APM]
+  als falls das ja fass lad aas las dass salsa als ass öl kajak fass saal aas da das las kalk all dass fad lass ja
+
+u04-5  sentences "Sätze"  [156 / 140 Zeichen, Ziel 55 APM]
+  lass das fad als kalk lad fall salsa falls da salsa fass saal lass das fass fall las dass ja als fad aas saal kajak kalk lass ass als das dass falls ja kalk
+
+u04-6  test      "Test"  [200 / 180 Zeichen, Ziel 55 APM]
+  salsa das falls fall öl las fass all als lad ja skala öl lass das fass aas lad das saal da fad fass dass das fad aas kajak dass lass aal lass das all dass salsa fad aas las all lass dass fad fall saal
+
+u05-1  intro     "Neu: G und H"  [52 / 50 Zeichen, Ziel 48 APM]
+  ggg hhh gfg hhh ggg ghgh gfg jhj gfg hg gfg jhhj ggg
+
+u05-2  drill     "Übung: G und H"  [72 / 70 Zeichen, Ziel 54 APM]
+  ög gö ha hjh hgga ögö ah hs hah fgg öhö hl höh ah öha ag gd ah ga hjh ag
+
+u05-3  combo     "Silben"  [93 / 90 Zeichen, Ziel 60 APM]
+  glas hal ag ka ah gl ga hö ah sah gas ss ög ha gö gala ff ag gö fö ga ss ah ga saga gl ss aha
+
+u05-4  words     "Wörter"  [113 / 110 Zeichen, Ziel 60 APM]
+  hals gag sag lag fall gas half jagd ja hall kahl als saga lad öl lag gala aha gag fall kahl saga sag sah aas hall
+
+u05-5  sentences "Sätze"  [156 / 140 Zeichen, Ziel 60 APM]
+  saga falls kalk das glas lag da ja hals aal gala ja fass öl half salsa lass das half gas gala glas aas hals all kahl gag ass saga das salsa all lag jagd gas
+
+u05-6  test      "Test"  [186 / 180 Zeichen, Ziel 60 APM]
+  hals lad kajak salsa öl lass das fass hall gag kahl das glas lag da fahl aal lag gag als gala lad saal las saga gala aal aha jagd aas half saga gas aal als kajak half lag all das da half
+
+u06-1  intro     "Neu: E und I"  [51 / 50 Zeichen, Ziel 52 APM]
+  eee iii ede kiik eee ie eie eiei ieie eiei deed kik
+
+u06-2  drill     "Übung: E und I"  [73 / 70 Zeichen, Ziel 59 APM]
+  diese he eige iel iee ege ek iege eglj kik je ses is seid ed ieg idöö kek
+
+u06-3  combo     "Silben"  [93 / 90 Zeichen, Ziel 65 APM]
+  le kiesel gl es kasse li is all klasse de fa öl il se ei alle ie kel lig heikel la feld galle
+
+u06-4  words     "Wörter"  [115 / 110 Zeichen, Ziel 65 APM]
+  fahl geige aas sei fliege sieg siehe lief gelee feile fahl kalk kajak gehe seide sie lade feige igel lag held seele
+
+u06-5  sentences "Sätze"  [148 / 140 Zeichen, Ziel 65 APM]
+  sie lag da das glas lag da da lag geld die fliege fiel ideal gasse edel ass jagd öl das glas fiel fee siegel kessel liga gasse felge igel heile lass
+
+u06-6  test      "Test"  [180 / 180 Zeichen, Ziel 65 APM]
+  das glas fiel leise lief sie ekel gehe jedes die fliege fiel lass das fass da lag geld sie lag da feile see fehde fiel das glas lag da sag leid sieg gefiel saal lag sie sah das eis
+
+u07-1  intro     "Neu: R und U"  [51 / 50 Zeichen, Ziel 56 APM]
+  rrr uuu frf uuu rrr ur rrr ruru rfr ur urur uru frf
+
+u07-2  drill     "Übung: R und U"  [73 / 70 Zeichen, Ziel 63 APM]
+  rar rfr au er sruu ru au ruf ru ue ug uju ruf du ri frf rau ir du ufu rud
+
+u07-3  combo     "Silben"  [93 / 90 Zeichen, Ziel 70 APM]
+  dr der herde ler uhr eder rad kerl aus he dauer de gu ader ra del gr auf di ge ga rei ug sehr
+
+u07-4  words     "Wörter"  [112 / 110 Zeichen, Ziel 70 APM]
+  ruder leder drei geier ehre rad darauf feder hilf kurs dir liga ruhig heile kegel ehre daher aus kugel sauer rad
+
+u07-5  sentences "Sätze"  [150 / 140 Zeichen, Ziel 70 APM]
+  der kies lag auf der erde frag die frau ihr seid leise sie fuhr ruhig der hase lief die fliege fiel er sah das rad sie sah das eis die idee gefiel ihr
+
+u07-6  test      "Test"  [193 / 180 Zeichen, Ziel 70 APM]
+  der kies lag auf der erde er sah das rad frag die frau die frau las sie fuhr ruhig da lag geld sie lag da ihr seid leise lass das er rief sie die idee gefiel ihr sie sah das eis das glas lag da
+
+u08-1  intro     "Neu: T und Z"  [50 / 50 Zeichen, Ziel 60 APM]
+  ttt zzz ftf zt tz zzz tzt tztz tzt zzz tft tztz tz
+
+u08-2  drill     "Übung: T und Z"  [71 / 70 Zeichen, Ziel 68 APM]
+  tze te tz itz zet tft iz ft zi lt att zez zz dt tat it tft tö rz ete ta
+
+u08-3  combo     "Silben"  [90 / 90 Zeichen, Ziel 75 APM]
+  ruft atz st zahlt te gel tu at it la hielt reist heit ast al fei teller katze at ler tt ll
+
+u08-4  words     "Wörter"  [111 / 110 Zeichen, Ziel 75 APM]
+  allee tief durst fliegt ziege lege setzt stift ruft las saga geduld teuer sieht see tafel zug teile feuer fragt
+
+u08-5  sentences "Sätze"  [145 / 140 Zeichen, Ziel 75 APM]
+  sie sagt ja das ist gut der zug hielt kurz die tafel ist leer heute ist es kalt er rief sie es ist fast zu kalt hier ist es ruhig er sagt es laut
+
+u08-6  test      "Test"  [198 / 180 Zeichen, Ziel 75 APM]
+  jeder tag ist gut frag die frau es ist kalt das heft liegt hier er sah das rad der zug hielt kurz der kater ist faul der hut ist alt sie fuhr ruhig sie sitzt da die tasse ist leer der stuhl ist frei
+
+u09-1  intro     "Neu: W und O"  [53 / 50 Zeichen, Ziel 64 APM]
+  www ooo sws owo swws owo swws olo wsw lool wo ooo www
+
+u09-2  drill     "Übung: W und O"  [72 / 70 Zeichen, Ziel 72 APM]
+  og we aw wa goo ow zoo wa ro sws ow wa olo olwö ro of öw ww foo wdww sws
+
+u09-3  combo     "Silben"  [91 / 90 Zeichen, Ziel 80 APM]
+  oh so was or it er wol jed tel zw sto wir or ose eis ger zw or euro lo las wo dose zw wo oh
+
+u09-4  words     "Wörter"  [115 / 110 Zeichen, Ziel 80 APM]
+  juli wasser koffer wartet zettel wurde folgt dort klasse los ort was rekord löwe wiese oase wusste war sogar siegel
+
+u09-5  sentences "Sätze"  [151 / 140 Zeichen, Ziel 80 APM]
+  oft ist es kalt der hof ist leer wo ist der hut das wort ist kurz die tasse ist leer wer ist da der kater ist faul der wolf heult laut die rose ist rot
+
+u09-6  test      "Test"  [186 / 180 Zeichen, Ziel 80 APM]
+  wo ist das rad das ist sehr gut das foto ist toll sie lag da der wolf heult laut es war sehr kalt das wasser ist kalt die hose ist zu kurz wo ist der hut er sah das rad das wort ist kurz
+
+u10-1  intro     "Neu: Q und P"  [53 / 50 Zeichen, Ziel 68 APM]
+  qqq ppp aqqa pqp aqqa öpö qqq ppp qaq pqp qqq pqp qpq
+
+u10-2  drill     "Übung: Q und P"  [71 / 70 Zeichen, Ziel 77 APM]
+  op aqu pa aqa up pa po app ap ipp pp pu pa equ pöp ap qu ape quer pi sp
+
+u10-3  combo     "Silben"  [95 / 90 Zeichen, Ziel 85 APM]
+  pu pe ue pa pr puder ap sp spie lei apfel pie kopf pa pl pie pu fel pr tze sp ap spie spi apfel
+
+u10-4  words     "Wörter"  [112 / 110 Zeichen, Ziel 85 APM]
+  gar quasi paket zelt tier pilot qualle frei pfad faul oper wahl quark profi platz ferkel zopf post fest quartier
+
+u10-5  sentences "Sätze"  [155 / 140 Zeichen, Ziel 85 APM]
+  pass gut auf das spiel ist aus die tafel ist leer hol die post sie lag da sie spart geld der pilot ist da er rief sie die uhr ist kaputt die pause ist kurz
+
+u10-6  test      "Test"  [193 / 180 Zeichen, Ziel 85 APM]
+  er spielt gitarre der hase lief die post ist da die suppe ist kalt die quelle ist klar der tag ist kurz der kies lag auf der erde das paket ist da hol die post der park ist still sie spart geld
+
+u11-1  intro     "Neu: C und Komma"  [54 / 50 Zeichen, Ziel 72 APM]
+  ccc ,,, cdc c,c, cdc ,c, dcd ,,, dcd c,c, ccc k,k ,c,c
+
+u11-2  drill     "Übung: C und Komma"  [71 / 70 Zeichen, Ziel 81 APM]
+  ck co lag, ch co cl ck ch euro, ck dcd wach, ach ck hoch, ck cdc ,k, ch
+
+u11-3  combo     "Silben"  [93 / 90 Zeichen, Ziel 90 APM]
+  och chor schw ta ach schl cke zucker icht lack schw ich tisch isch lack schr uch che och lich
+
+u11-4  words     "Wörter"  [112 / 110 Zeichen, Ziel 90 APM]
+  schlaf chip schaf deutsch geschichte ich schuhe ziffer wirklich dick durch jacke recht chor clique sprache sache
+
+u11-5  sentences "Sätze"  [158 / 140 Zeichen, Ziel 90 APM]
+  ich koche heute suppe das wort ist kurz das ist richtig er sagt es laut der tisch ist leer es ist leicht ich trage die jacke sie hat recht das wasser ist kalt
+
+u11-6  test      "Test"  [181 / 180 Zeichen, Ziel 90 APM]
+  sei leise, er liest er hat zeit das dach ist dicht ich trage die jacke das glas lag da ich hoffe, du hast zeit das ist richtig ich suche das heft auch das ist gut die pause ist kurz
+
+u12-1  intro     "Neu: V und M"  [52 / 50 Zeichen, Ziel 76 APM]
+  vvv mmm vmv mvm mvmv mjm vvv mjm mvmv mjm vmv mv vmv
+
+u12-2  drill     "Übung: V und M"  [71 / 70 Zeichen, Ziel 86 APM]
+  gvm ov mem em am rm vo va mom mt jvi vmma um md vfv om em mim ev jmj im
+
+u12-3  combo     "Silben"  [92 / 90 Zeichen, Ziel 95 APM]
+  mu mit et em level as lampe ert am va vase il maus me mu vi im ed malt imme vogel ede am sch
+
+u12-4  words     "Wörter"  [111 / 110 Zeichen, Ziel 95 APM]
+  macht vater comic trotzdem sprache vielleicht schmutzig vogel masse arm strom kamera mir komma siehe klima mama
+
+u12-5  sentences "Sätze"  [156 / 140 Zeichen, Ziel 95 APM]
+  er kommt gleich das meer ist ruhig das wetter ist mild ich koche heute suppe mir ist warm die maus ist weg es ist mir egal ich komme gleich der film ist gut
+
+u12-6  test      "Test"  [184 / 180 Zeichen, Ziel 95 APM]
+  mama kocht heute ich koche heute suppe der zug ist da das wasser ist kalt der tisch ist leer er rief sie die tafel ist leer der vogel sitzt auf dem dach der film ist gut leise lief sie
+
+u13-1  intro     "Neu: X und Punkt"  [53 / 50 Zeichen, Ziel 80 APM]
+  xxx ... x.x l..l x.x .x x. .x x. .x. xxx x.x. x.x ...
+
+u13-2  drill     "Übung: X und Punkt"  [70 / 70 Zeichen, Ziel 90 APM]
+  xp fix. xa ix ax ux xa .l. ix text. sxs seit. hexe. xi ax ux xa sxs xt
+
+u13-3  combo     "Silben"  [91 / 90 Zeichen, Ziel 100 APM]
+  ext fe ix reflex ext xe schw xi ex texte xe ext exakt vo extrem fax ext ass ax ex ext rr öx
+
+u13-4  words     "Wörter"  [112 / 110 Zeichen, Ziel 100 APM]
+  durch experte extra hexe taxi luxus ziel reflex kegel ehrlich text viel praxis mixer etwa pixel hexe heide exakt
+
+u13-5  sentences "Sätze"  [145 / 140 Zeichen, Ziel 100 APM]
+  das meer ist ruhig. die post ist da. leise lief sie. die uhr ist kaputt. opa liest die post. die axt ist scharf. der text ist kurz. mir ist warm.
+
+u13-6  test      "Test"  [199 / 180 Zeichen, Ziel 100 APM]
+  die fliege fiel. das ziel ist klar. es ist kalt. die kuh frisst gras. der text ist kurz. die quelle ist klar. der himmel ist klar. da lag geld. ihr seid leise. der platz ist frei. der kater ist faul.
+
+u14-1  intro     "Neu: Y und Bindestrich"  [53 / 50 Zeichen, Ziel 84 APM]
+  yyy --- y- y-y- y-y ö-ö y-y -y -y-y -y aya -y aya ö-ö
+
+u14-2  drill     "Übung: Y und Bindestrich"  [70 / 70 Zeichen, Ziel 95 APM]
+  ö-ö yypr sy py m-y yay yt aya ey yay -ö- ly gyy ey yjrw ay yyy y-k e-y
+
+u14-3  combo     "Silben"  [90 / 90 Zeichen, Ziel 105 APM]
+  yu system py yo est ey ty party sy yoga ry e-auto gy my ay sy lyrik ay ar ye ach mythos ty
+
+u14-4  words     "Wörter"  [117 / 110 Zeichen, Ziel 105 APM]
+  fragte yoga yeti hip-hop spray y-achse lyrik tee-ei quasi olympia jo-jo ass yacht system yoga form asyl kopf joystick
+
+u14-5  sentences "Sätze"  [141 / 140 Zeichen, Ziel 105 APM]
+  die e-mail ist da. das glas lag da. das t-shirt ist rot. das system ist alt. der rhythmus ist gut. die katze sitzt still. der tisch ist leer.
+
+u14-6  test      "Test"  [190 / 180 Zeichen, Ziel 105 APM]
+  das t-shirt ist rot. ich trage die jacke. oft ist es kalt. sie malt gerade. lass das fass. der chef ist da. die playlist ist super. der hase sitzt still. jeder tag ist gut. er spielt hockey.
+
+u15-1  intro     "Neu: B und N"  [53 / 50 Zeichen, Ziel 88 APM]
+  bbb nnn bfb nnn bn bnbn fbbf jnj bn njn nbnb nnn fbbf
+
+u15-2  drill     "Übung: B und N"  [70 / 70 Zeichen, Ziel 99 APM]
+  nbiv jnj bt ebu onn ba ubi kenn ni gn nd ns env abö rb bön nt ingen un
+
+u15-3  combo     "Silben"  [90 / 90 Zeichen, Ziel 110 APM]
+  ri nut rre egen finger malen nde eun habe ring beste egen art un gi ho tragen al pf fragen
+
+u15-4  words     "Wörter"  [114 / 110 Zeichen, Ziel 110 APM]
+  ordner diese ein fangen geschlossen e-sport raum puder hilfe zucker begann nie backt hoffen schwimmen passen kante
+
+u15-5  sentences "Sätze"  [121 / 140 Zeichen, Ziel 110 APM]
+  in den ferien haben wir eine radtour entlang der elbe gemacht. der koch probiert die sauce und gibt noch etwas salz dazu.
+
+u15-6  test      "Test"  [197 / 180 Zeichen, Ziel 110 APM]
+  das buch ist neu. mein laptop startet langsam, deshalb mache ich mir einen kaffee. es ist mir egal. die katze liegt den ganzen tag faul in der sonne. das essen ist fertig. morgen ist ein neuer tag.
+
+u16-1  intro     "Neu: Großbuchstaben"  [50 / 50 Zeichen, Ziel 80 APM]
+  Ff Jj Dd Kk Ss Ll Aa Öö Dd Jj Dd Nn Aa Ll Ff Ii Cc
+
+u16-2  drill     "Übung: Umschalttaste"  [71 / 70 Zeichen, Ziel 90 APM]
+  Ii In Du So Leder Rr Pp Zz Na ABC Tempo TV Am In Hall Zu Du WLAN Qq Rat
+
+u16-3  combo     "Wortanfänge"  [92 / 90 Zeichen, Ziel 100 APM]
+  Lö Ke Feh Gru Cha Ja Rh Pr Py Fl Gy Ri Fe Men Mi Te Ri Vie Au Bri Pro Ha Lie Sp Ze Kle Zi Lö
+
+u16-4  words     "Wörter"  [114 / 110 Zeichen, Ziel 100 APM]
+  Linie Pony nun Kuss Aas Fass richtig Zopf hatte Hilfe Kiel Ast Bild Mensch Kur Viertel klein fremd Wolke fahl Gelb
+
+u16-5  sentences "Sätze"  [112 / 140 Zeichen, Ziel 100 APM]
+  Meine Schwester spielt jeden Abend eine Stunde Klavier. Wir warten an der Haltestelle, aber der Bus kommt nicht.
+
+u16-6  test      "Test"  [197 / 180 Zeichen, Ziel 100 APM]
+  Der Zug nach Hamburg steht seit einer halben Stunde vor dem Bahnhof. Es ist schön, abends mit Freunden am Ufer zu sitzen und zu plaudern. Die Bibliothek bleibt am Montag den ganzen Tag geschlossen.
+
+u17-1  intro     "Neu: Ä, Ü und ß"  [53 / 50 Zeichen, Ziel 84 APM]
+  äää üüü ßßß äü üß ßßß öääö Üü ßöß äää üöü ßöß äüä üöü
+
+u17-2  drill     "Übung: Ä, Ü und ß"  [72 / 70 Zeichen, Ziel 95 APM]
+  üß äf üß äs ürü wüä iß äöä säz ürü väj eiß äf ieß äf eß aß öüö üöü äh ßi
+
+u17-3  combo     "Silben"  [94 / 90 Zeichen, Ziel 105 APM]
+  pü rin ähl üf ni ges groß sa äv fühlen är kühl iff ür über fä spa ehr fällt müssen kürzer kühl
+
+u17-4  words     "Wörter"  [110 / 110 Zeichen, Ziel 105 APM]
+  fühlen ändern öffnet Käse mag Vater Prüfung erzählen Quiz Ferien außerdem hässlich Jacke süß jünger vielleicht
+
+u17-5  sentences "Sätze"  [127 / 140 Zeichen, Ziel 105 APM]
+  Mein Großvater läuft jeden Morgen fünf Kilometer durch den Wald. Zum Frühstück gibt es Müsli mit Joghurt und frischen Früchten.
+
+u17-6  test      "Test"  [197 / 180 Zeichen, Ziel 105 APM]
+  Sie träumt davon, eines Tages mit dem Rucksack um die Welt zu reisen. Die Kollegin bringt jeden Freitag einen Kuchen mit zur Arbeit. Mein Großvater läuft jeden Morgen fünf Kilometer durch den Wald.
+
+u18-1  intro     "Neu: 1 bis 5"  [50 / 50 Zeichen, Ziel 56 APM]
+  111 s2s d33d f4f 555 111 24 333 f4f 52 131 252 333
+
+u18-2  drill     "Übung: 1 bis 5"  [70 / 70 Zeichen, Ziel 63 APM]
+  31 5f5 d3d 52 25 f4f 15 f5f 11 22 32 5f5 14 44 431 4454 3d3 432 545 15
+
+u18-3  combo     "Zahlen im Text"  [99 / 90 Zeichen, Ziel 70 APM]
+  12 Äpfel, 144 Euro, 11 Äpfel, um 5 Uhr, Platz 12, Klasse 5, 3.42 Uhr, Nummer 412, 21 km, 3 Stunden.
+
+u18-4  test      "Test"  [151 / 180 Zeichen, Ziel 70 APM]
+  Unsere Schule wurde vor 125 Jahren gegründet und feiert ein großes Fest. Das Buch hat 325 Seiten. Ein Ticket für das Konzert am Samstag kostet 45 Euro.
+
+u19-1  intro     "Neu: 6 bis 0"  [52 / 50 Zeichen, Ziel 60 APM]
+  6f6 j77j 808 989 0ö0 f6f j7j k8k 9l9 ö00ö 686 777 80
+
+u19-2  drill     "Übung: 6 bis 0"  [71 / 70 Zeichen, Ziel 68 APM]
+  69 9060 8757 k8k 868 60 908 9l9 96 9998 85 39 89 0ö0 67 9008 618 6f6 90
+
+u19-3  combo     "Zahlen im Text"  [101 / 90 Zeichen, Ziel 75 APM]
+  Seite 200, 16 Punkte, 1452 Meter, Kapitel 28, Klasse 9, 18 Schüler, 7 Schüler, Seite 178, Kapitel 16.
+
+u19-4  test      "Test"  [189 / 180 Zeichen, Ziel 75 APM]
+  Die Stadtbibliothek hat mehr als 80.000 Bücher und 600 Filme. Heute sind es 17 Grad. Der höchste Berg in unserer Gegend ist nur 980 Meter hoch. Am 9. November 1989 fiel in Berlin die Mauer.
+
+u20-1  intro     "Neu: Satzzeichen"  [52 / 50 Zeichen, Ziel 64 APM]
+  !" ?(? l:l ";"; "; ((( !)!) !'!' !" ?ö? :l: k;;k "s"
+
+u20-2  drill     "Übung: Satzzeichen"  [74 / 70 Zeichen, Ziel 72 APM]
+  was? "was" da? "nie" ?? ?! !! ;; "da" mach's wo; es; (da) oh; ?! ob? "was"
+
+u20-3  combo     "Wendungen"  [94 / 90 Zeichen, Ziel 80 APM]
+  Hallo! Wie bitte? toll "Start" (unten) gibt's hat's Schüler "Fass" nimm's Na, wie war's? Grau?
+
+u20-4  words     "Wörter"  [112 / 110 Zeichen, Ziel 80 APM]
+  Schuh? Quelle; (spielen) (teuer) Hip-Hop; Erdkunde besser (Delle) Pizza! nimm's Morgen: Eis! Stück? Jacke "Meer"
+
+u20-5  sentences "Sätze"  [136 / 140 Zeichen, Ziel 80 APM]
+  Weißt du, wie spät es ist? Mein Akku ist leer. Im Sommer sitzen wir abends lange im Garten, essen Melonen und reden, bis es dunkel wird.
+
+u20-6  test      "Test"  [181 / 180 Zeichen, Ziel 80 APM]
+  Unser Motto für diese Woche lautet: "Lieber langsam und richtig!" So ein Glück, wir haben's gerade noch zum Zug geschafft! Der Ausflug (mit Picknick am See) findet am Samstag statt.
+
+u21-1  intro     "Neu: Sonderzeichen"  [50 / 50 Zeichen, Ziel 48 APM]
+  @#@ €$€ +ö+ *** ö##ö /// &# %f% d§d €$€$ =€ @§ d€d
+
+u21-2  drill     "Übung: Sonderzeichen"  [72 / 70 Zeichen, Ziel 54 APM]
+  2$ @@ a*y 1% @@ 9$ 8% x*y 9/6 @@ b=3 1$ 6$ c*x ## @@ && c+b 8/1 §§ == +=
+
+u21-3  combo     "Typische Muster"  [95 / 90 Zeichen, Ziel 60 APM]
+  § 52, 1/2 Liter, Berg & Klein, 6*2=12, lea@example.com, x = 16, klasse7b@example.com, und/oder.
+
+u21-4  sentences "Sätze"  [146 / 140 Zeichen, Ziel 60 APM]
+  Die Pizza kostet 8,50 € und das Getränk 2,90 €. Die Werkstatt Berg & Sohn repariert seit vielen Jahren Fahrräder. In der Stadt gilt meist 50 km/h.
+
+u21-5  test      "Test"  [183 / 180 Zeichen, Ziel 60 APM]
+  Schick die Fotos bitte an lena.berg@example.com, sie sammelt alles. Nimm 1/2 Liter Milch und 4 Eier. Heute gibt es 35 % Rabatt auf alle Schuhe. In New York kostet ein Kaffee etwa 7 $.
+
+u22-1  test      "Langer Text 1"  [485 / 450 Zeichen, Ziel 140 APM]
+  Pfannkuchen gehören zu den einfachsten Gerichten, die man kochen kann. Für vier Portionen brauchst du 250 Gramm Mehl, einen halben Liter Milch, drei Eier und eine Prise Salz. Verrühre zuerst das Mehl mit der Milch, bis keine Klümpchen mehr zu sehen sind, und gib dann die Eier dazu. Lass den Teig etwa 15 Minuten ruhen. In der Zwischenzeit erhitzt du etwas Butter in einer Pfanne. Gib nun eine kleine Kelle Teig hinein und schwenke die Pfanne, damit sich der Teig gleichmäßig verteilt.
+
+u22-2  test      "Langer Text 2"  [517 / 450 Zeichen, Ziel 140 APM]
+  Immer mehr Menschen fahren in der Stadt mit dem Fahrrad zur Arbeit oder zur Schule. Das hat viele Vorteile: Man steht nicht im Stau, spart Geld für Benzin oder Tickets und bewegt sich ganz nebenbei. Viele Städte bauen deshalb neue Radwege und mehr Abstellplätze (vor allem an Bahnhöfen). Trotzdem ist nicht alles perfekt. An manchen Kreuzungen wird es eng, und nicht jeder Autofahrer achtet auf Radfahrer. Ein Helm, helle Kleidung und ein gutes Licht sind daher wichtig, besonders im Winter, wenn es früh dunkel wird.
+
+u22-3  test      "Abschlusstest"  [463 / 450 Zeichen, Ziel 140 APM]
+  In unserer Straße wohnen 32 Familien in 12 Häusern. Am Strand bauen die Kinder eine riesige Burg aus Sand. Wer hat meinen Schlüssel gesehen? Ich finde ihn nirgends! Als wir oben auf dem Gipfel ankamen, lag unter uns ein weißes Meer aus Wolken. Zimmer 214 liegt im 2. Stock, gleich neben dem Aufzug. Unser Motto für diese Woche lautet: "Lieber langsam und richtig!" Heute gibt es 10 % Rabatt auf alle Schuhe. Am Abend wird es kalt, also nimm lieber eine Jacke mit.
+
+weaknessDrill(u17)  [221 Zeichen]
+  Clique quer quasi Fenster Aquarell hält quasi Arbeit äää Käse Kette älter äää wählt qui y-Achse öäö backt Pilot rfr Aal fällt erzählt Clique Ja-Wort tft öffnet Art äää rrr kauft läuft trägt Clique Pilot Hotel Hälfte heute
+
+sprintText(u6)  [239 Zeichen]
+  sie sah das eis feige ledig gala sie lag da fell fasse half egal diese selig halle lege fall das glas lag da leise lief sie lass das all esel die geige lass das fass die fliege fiel da lag geld das siehe geige idee sah seil sie sah das eis
+
+gameWords(u06, 20)  [106 Zeichen]
+  gehe kegel sie fahl all gilde keil hefe seele hagel lief hilf geld alles leise half siegel klee edel selig
+
+sprintText(u16)  [223 Zeichen]
+  Mein Freund wohnt in einer kleinen Stadt am Meer. Ich habe mein Handy heute zu Hause liegen lassen. Die Pizza kommt frisch aus dem Ofen und duftet herrlich. Im Park spielen Kinder Fangen, und die Eltern sitzen auf der Bank.

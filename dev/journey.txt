@@ -1,0 +1,173 @@
+Tippwerk Lernweg-Simulation (Seed 7), 120 Tage ab 4.1.2027
+Künstlicher Lernender (Potenzgesetz der Tippzeit, neue Tasten langsamer, schwankende Tagesform). Kein Versprechen für echte Menschen.
+Geübt an 117 Tagen, reine Tippzeit 25 Std, 829 Übungen.
+Kurs fertig an Tag 31, Tempo-Phase an 86 Tagen, Stufe am Ende 4 von 24, Bestwert 51 WPM.
+Erste Prognose mit Datum an Tag 52; am Ende: ok, 100 WPM etwa 27.9.2028 (513 Tage, Sicherheit medium).
+Prognose von Tag 60 für die Übungszeit an Tag 120 (25 Std): 48,8 WPM, tatsächlich 46 WPM (Faktor 1,06)
+Echte Zeit pro Tag / gewählte Minuten: Median 1,01 (97 komplette Tage). Größter Zustand 44,1 KB, Verlauf 35,1 KB.
+Schritte, echte / geplante Minuten: bigram 0,86 (135), push 1,13 (122), review 0,94 (114), test 1,07 (112), words 0,95 (91), clean 1,02 (83), lesson:combo 1,03 (29), lesson:drill 1,04 (28), lesson:test 0,92 (24), lesson:words 0,99 (24), lesson:intro 1,28 (21), lesson:sentences 0,96 (21), weak 0,86 (20), info 0,94 (1)
+Tag   1 Mo 2027-01-04 | 10 Min | Plan 8,5 Min, 3/3 erledigt | Zeit 11,8 Min | Kurs u01 | Test – | Tempo 4 WPM | Stufe 0 | need-data (5 Tests, 3 Tage fehlen)
+         Grundstellung u01-1* u01-2*
+Tag   2 Di 2027-01-05 | 10 Min | Plan 11 Min, 3/3 erledigt | Zeit 11,9 Min | Kurs u01 | Test – | Tempo 6 WPM | Stufe 0 | need-data (5 Tests, 3 Tage fehlen)
+         u01-3* u01-4*
+Tag   3 Mi 2027-01-06 | 15 Min | Plan 13 Min, 3/3 erledigt | Zeit 8,8 Min | Kurs u02 | Test – | Tempo 7 WPM | Stufe 0 | need-data (5 Tests, 3 Tage fehlen)
+         u01-2*** u01-3*** u01-4** [Plan neu: course, 15 Min]
+Tag   4 Do 2027-01-07 | 30 Min | Plan 28 Min, 8/8 erledigt | Zeit 22,1 Min | Kurs u03 (heute schon neu) | Test – | Tempo 9 WPM | Stufe 0 | need-data (5 Tests, 3 Tage fehlen)
+         u02-1* u02-2* u02-3* u02-4** u02-2** u02-3**
+Tag   5 Fr 2027-01-08 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 14,3 Min | Kurs u04 (heute schon neu) | Test – | Tempo 10 WPM | Stufe 0 | need-data (5 Tests, 3 Tage fehlen)
+         u03-1* u03-2* u03-3* u03-4**
+Tag   6 Sa 2027-01-09 | 10 Min (schlechter Tag) | Plan 11 Min, 6/6 erledigt | Zeit 12,7 Min | Kurs u04 | Test 8 WPM 89 % (Kurs) | Tempo 8 WPM | Stufe 0 | need-data (4 Tests, 2 Tage fehlen)
+         u04-1* u04-2* u04-3*
+Tag   7 So 2027-01-10 | 10 Min | Plan 10,5 Min, 5/5 erledigt | Zeit 8,6 Min | Kurs u04 | Test 13 WPM 96 % (Kurs) | Tempo 11 WPM | Stufe 0 | need-data (3 Tests, 1 Tage fehlen)
+         u04-4*** u04-5***
+Tag   8 Mo 2027-01-11 | 30 Min | Plan 29,5 Min, 12/12 erledigt | Zeit 27,6 Min | Kurs u06 (heute schon neu) | Test 14 WPM 96 % (Kurs) | Tempo 12 WPM | Stufe 0 | need-data (2 Tests, 0 Tage fehlen)
+         u04-2*** u04-3* u04-6** [Plan neu: course, 30 Min] u05-1* u05-2* u05-3** u05-4** u05-5*** u05-6***
+Tag   9 Di 2027-01-12 | 10 Min (geändert) | Plan 9,5 Min, 5/5 erledigt | Zeit 9,8 Min | Kurs u06 | Test 19 WPM 97 % (Kurs) | Tempo 14 WPM | Stufe 0 | need-data (1 Tests, 0 Tage fehlen)
+         u06-1* u06-2* [Plan neu: course, 10 Min] u06-3**
+Tag  10 Mi 2027-01-13 | 15 Min (geändert) | Plan 15 Min, 7/7 erledigt | Zeit 15 Min | Kurs u07 | Test 19 WPM 96 % (Kurs) | Tempo 15 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u06-4** [Plan neu: course, 15 Min] u06-5* u06-6** [Plan neu: course, 15 Min] u07-1* u07-2*
+Tag  11 Do 2027-01-14 | 15 Min | Plan 13,5 Min, 6/6 erledigt | Zeit 13,7 Min | Kurs u08 | Test 16 WPM 98 % (Kurs) | Tempo 16 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u07-3** u07-4* u07-5** u07-6** [Plan neu: course, 15 Min]
+Tag  12 Fr 2027-01-15 | 30 Min | Plan 30 Min, 13/13 erledigt | Zeit 28,6 Min | Kurs u09 (heute schon neu) | Test 16 WPM 96 % (Kurs) | Tempo 17 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u08-1* u08-2* u08-3** u08-4** u08-5** u08-6** u08-2** u08-3** u08-4** u08-5***
+Tag  13 Sa 2027-01-16 | 15 Min | Plan 15 Min, 8/8 erledigt | Zeit 13,6 Min | Kurs u09 | Test 20 WPM 98 % (Kurs) | Tempo 18 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u09-1* u09-2** u09-3** u09-4** u09-5**
+Tag  14 So 2027-01-17 | 20 Min | Plan 18,5 Min, 10/10 erledigt | Zeit 18,4 Min | Kurs u10 | Test 22 WPM 99 % (Kurs) | Tempo 19 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u09-4** u09-5*** u09-6*** [Plan neu: course, 20 Min] u10-1* u10-2* u10-3** u10-4**
+Tag  15 Mo 2027-01-18 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,3 Min | Kurs u11 | Test 22 WPM 99 % (Kurs) | Tempo 19 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u10-5** u10-6*** [Plan neu: course, 10 Min] u11-1* u11-2*
+Tag  16 Di 2027-01-19 | 10 Min (schlechter Tag) | Plan 9,5 Min, 6/6 erledigt | Zeit 11,4 Min | Kurs u11 | Test 17 WPM 96 % (Kurs) | Tempo 19 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u11-3* u11-4* u11-5**
+Tag  17 Mi 2027-01-20 | 10 Min | Plan 8 Min, 4/4 erledigt | Zeit 6,6 Min | Kurs u12 | Test 21 WPM 95 % (Kurs) | Tempo 20 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u11-4** u11-6** [Plan neu: course, 10 Min]
+Tag  18 Do 2027-01-21 | 20 Min (geändert) | Plan 20,5 Min, 11/11 erledigt | Zeit 20,7 Min | Kurs u13 (heute schon neu) | Test 21 WPM 98 % (Kurs) | Tempo 21 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u12-1* u12-2* u12-3* [Plan neu: course, 20 Min] u12-4* u12-5** u12-6** u12-4** u12-5**
+Tag  19 Fr 2027-01-22 | 10 Min | Plan 10,5 Min, 7/7 erledigt | Zeit 11,4 Min | Kurs u13 | Test 20 WPM 99 % (Kurs) | Tempo 20 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u13-1* u13-2* u13-3* u13-4*
+Tag  20 Sa 2027-01-23 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,9 Min | Kurs u14 | Test 24 WPM 99 % (Kurs) | Tempo 21 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u13-5** u13-6** [Plan neu: course, 10 Min] u14-1* u14-2*
+Tag  21 So 2027-01-24 | 10 Min | Plan 9,5 Min, 6/6 erledigt | Zeit 9,9 Min | Kurs u14 | Test 21 WPM 99 % (Kurs) | Tempo 21 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u14-3* u14-4* u14-5*
+Tag  22 Mo 2027-01-25 | 30 Min | Plan 26 Min, 12/12 erledigt | Zeit 24,2 Min | Kurs u16 (heute schon neu) | Test 22 WPM 100 % (Kurs) | Tempo 22 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u14-4* u14-5** u14-6** [Plan neu: course, 30 Min] u15-1* u15-2* u15-3* u15-4* u15-5* u15-6**
+Tag  23 Di 2027-01-26 | 10 Min | Plan 10,5 Min, 7/7 erledigt | Zeit 11,8 Min | Kurs u16 | Test 20 WPM 97 % (Kurs) | Tempo 21 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u16-1* u16-2* u16-3* u16-4*
+Tag  24 Mi 2027-01-27 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 9,8 Min | Kurs u17 | Test 22 WPM 96 % (Kurs) | Tempo 22 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u16-5** u16-6** [Plan neu: course, 10 Min] u17-1* u17-2*
+Tag  25 Do 2027-01-28 | 10 Min | Plan 10 Min, 6/6 erledigt | Zeit 9,4 Min | Kurs u17 | Test 19 WPM 96 % (Kurs) | Tempo 21 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u17-3* u17-4* u17-5**
+Tag  26 Fr 2027-01-29 | 30 Min (geändert) | Plan 28 Min, 14/14 erledigt | Zeit 26,8 Min | Kurs u17 | Test 20 WPM 97 % (Kurs) | Tempo 21 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u17-3* u17-4* u17-6* u17-2* u17-3* u17-4* u17-5** [Plan neu: course, 30 Min] u17-3** u17-4* u17-6*
+Tag  27 Sa 2027-01-30 | 10 Min (geändert) | Plan 22 Min, 11/11 erledigt | Zeit 22,2 Min | Kurs u19 (heute schon neu) | Test 21 WPM 97 % (Kurs) | Tempo 20 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u17-2* u17-4** u17-6** [Plan neu: course, 30 Min] u18-1* u18-2* u18-3** u18-4** u18-2* u18-3** [Plan neu: course, 10 Min]
+Tag  28 So 2027-01-31 | 15 Min (schlechter Tag) | Plan 13,5 Min, 7/7 erledigt | Zeit 17,1 Min | Kurs u20 (heute schon neu) | Test 19 WPM 94 % | Tempo 20 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u19-1** u19-2* u19-3* u19-4**
+Tag  29 Mo 2027-02-01 | 10 Min | Plan 9,5 Min, 6/6 erledigt | Zeit 9,2 Min | Kurs u20 | Test 22 WPM 96 % | Tempo 20 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u20-1** u20-2* u20-3*
+Tag  30 Di 2027-02-02 | 10 Min | Plan 9,5 Min, 5/5 erledigt | Zeit 8,6 Min | Kurs u21 | Test 22 WPM 98 % | Tempo 21 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u20-4** u20-5*** u20-6** [Plan neu: course, 10 Min]
+Tag  31 Mi 2027-02-03 | 15 Min | Plan 13 Min, 7/7 erledigt | Zeit 14,5 Min | Tempo | Test 23 WPM 98 % | Tempo 21 WPM | Stufe 0 | need-data (nur Trend: Kurs-Tests mit wenigen Tasten)
+         u21-1** u21-2** u21-3* u21-4** u21-5*** [Plan neu: tempo, 15 Min]
+Tag  32 Do 2027-02-04 | 10 Min (geändert) | Plan 10 Min, 5/5 erledigt | Zeit 9,5 Min | Tempo | Test 27 WPM 99 % | Tempo 23 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+         [Plan neu: tempo, 10 Min]
+Tag  33 Fr 2027-02-05 | 20 Min (schlechter Tag) | Plan 19,5 Min, 8/8 erledigt | Zeit 20,6 Min | Tempo | Test 22 WPM 97 % | Tempo 23 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  34 Sa 2027-02-06 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,1 Min | Tempo | Test 26 WPM 98 % | Tempo 24 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  35 So 2027-02-07 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 15,8 Min | Tempo | Test 24 WPM 100 % | Tempo 24 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  36 Mo 2027-02-08 | 15 Min (geändert) | Plan 15,5 Min, 7/7 erledigt | Zeit 14 Min | Tempo | Test 27 WPM 95 % | Tempo 25 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+         [Plan neu: tempo, 15 Min]
+Tag  37 Di 2027-02-09 | 30 Min | Plan 29,5 Min, 8/8 erledigt | Zeit 27 Min | Tempo | Test 28 WPM 97 % | Tempo 25 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  38 Mi 2027-02-10 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 15,3 Min | Tempo | Test 27 WPM 97 % | Tempo 26 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  39 Do 2027-02-11 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19 Min | Tempo | Test 30 WPM 98 % | Tempo 27 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  40 Fr 2027-02-12 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 18,2 Min | Tempo | Test 30 WPM 98 % | Tempo 28 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  41 Sa 2027-02-13 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 11,2 Min | Tempo | Test 28 WPM 95 % | Tempo 29 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  42 So 2027-02-14 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,7 Min | Tempo | Test 29 WPM 97 % | Tempo 29 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  43 Mo 2027-02-15 | 30 Min | Plan 29,5 Min, 8/8 erledigt | Zeit 28,1 Min | Tempo | Test 29 WPM 98 % | Tempo 29 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  44 Di 2027-02-16 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,5 Min | Tempo | Test 29 WPM 97 % | Tempo 29 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  45 Mi 2027-02-17 | 30 Min (geändert) | Plan 28 Min, 8/8 erledigt | Zeit 27,4 Min | Tempo | Test 27 WPM 96 % | Tempo 28 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+         [Plan neu: tempo, 30 Min]
+Tag  46 Do 2027-02-18 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,3 Min | Tempo | Test 30 WPM 99 % | Tempo 29 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  47 Fr 2027-02-19 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 9,1 Min | Tempo | Test 31 WPM 97 % | Tempo 29 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  48 Sa 2027-02-20 | 30 Min | Plan 29,5 Min, 8/8 erledigt | Zeit 28,1 Min | Tempo | Test 32 WPM 98 % | Tempo 30 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  49 So 2027-02-21 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 11 Min | Tempo | Test 30 WPM 99 % | Tempo 30 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  50 Mo 2027-02-22 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,1 Min | Tempo | Test 31 WPM 97 % | Tempo 31 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  51 Di 2027-02-23 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,4 Min | Tempo | Test 32 WPM 96 % | Tempo 31 WPM | Stufe 0 | need-data (Trend, zu früh für ein Datum)
+Tag  52 Mi 2027-02-24 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,7 Min | Tempo | Test 30 WPM 99 % | Tempo 31 WPM | Stufe 0 | ok: 100 WPM etwa Feb. 2028 (b=0,52, low)
+Tag  53 Do 2027-02-25 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,1 Min | Tempo | Test 31 WPM 98 % | Tempo 31 WPM | Stufe 0 | ok: 100 WPM etwa März 2028 (b=0,51, low)
+Tag  54 Fr 2027-02-26 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,4 Min | Tempo | Test 32 WPM 98 % | Tempo 31 WPM | Stufe 0 | ok: 100 WPM etwa März 2028 (b=0,51, low)
+Tag  55 Sa 2027-02-27 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,1 Min | Tempo | Test 33 WPM 97 % | Tempo 32 WPM | Stufe 0 | ok: 100 WPM etwa März 2028 (b=0,51, low)
+Tag  56 So 2027-02-28 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 11,3 Min | Tempo | Test 32 WPM 100 % | Tempo 32 WPM | Stufe 0 | ok: 100 WPM etwa März 2028 (b=0,5, low)
+Tag  57 Mo 2027-03-01 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,8 Min | Tempo | Test 30 WPM 96 % | Tempo 32 WPM | Stufe 0 | ok: 100 WPM etwa Juni 2028 (b=0,48, low)
+Tag  58 Di 2027-03-02 | 20 Min (geändert) | Plan 20,5 Min, 8/8 erledigt | Zeit 20 Min | Tempo | Test 34 WPM 98 % | Tempo 32 WPM | Stufe 0 | ok: 100 WPM etwa Juni 2028 (b=0,48, low)
+         [Plan neu: tempo, 20 Min]
+Tag  59 Mi 2027-03-03 | 30 Min (geändert) | Plan 30 Min, 12/12 erledigt | Zeit 28,6 Min | Tempo | Test 32 WPM 94 % | Tempo 32 WPM | Stufe 0 | ok: 100 WPM etwa Juli 2028 (b=0,47, low)
+         [Plan neu: tempo, 30 Min]
+Tag  60 Do 2027-03-04 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 11 Min | Tempo | Test 32 WPM 97 % | Tempo 32 WPM | Stufe 0 | ok: 100 WPM etwa Sept. 2028 (b=0,46, low)
+Tag  61 Fr 2027-03-05 | 30 Min | Plan 29,5 Min, 8/8 erledigt | Zeit 27,9 Min | Tempo | Test 36 WPM 100 %, Stufe 1 | Tempo 33 WPM | Stufe 1 | ok: 100 WPM etwa Juni 2028 (b=0,47, low)
+Tag  62 Sa 2027-03-06 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10 Min | Tempo | Test 36 WPM 96 % | Tempo 34 WPM | Stufe 1 | ok: 100 WPM etwa Nov. 2028 (b=0,44, low)
+Tag  63 So 2027-03-07 | kein Training
+Tag  64 Mo 2027-03-08 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 11,1 Min | Tempo | Test 36 WPM 98 % | Tempo 34 WPM | Stufe 1 | ok: 100 WPM etwa Nov. 2028 (b=0,44, low)
+Tag  65 Di 2027-03-09 | 20 Min (geändert) | Plan 20 Min, 7/7 erledigt | Zeit 18,9 Min | Tempo | Test 36 WPM 98 % | Tempo 35 WPM | Stufe 1 | ok: 100 WPM etwa Okt. 2028 (b=0,45, low)
+         [Plan neu: tempo, 20 Min]
+Tag  66 Mi 2027-03-10 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,8 Min | Tempo | Test 38 WPM 99 % | Tempo 36 WPM | Stufe 1 | ok: 100 WPM etwa Juni 2028 (b=0,49, low)
+Tag  67 Do 2027-03-11 | kein Training
+Tag  68 Fr 2027-03-12 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,8 Min | Tempo | Test 36 WPM 98 % | Tempo 36 WPM | Stufe 1 | ok: 100 WPM etwa Okt. 2028 (b=0,46, low)
+Tag  69 Sa 2027-03-13 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 20,3 Min | Tempo | Test 35 WPM 99 % | Tempo 36 WPM | Stufe 1 | ok: 100 WPM etwa Juli 2028 (b=0,48, medium)
+Tag  70 So 2027-03-14 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 15,5 Min | Tempo | Test 37 WPM 98 % | Tempo 36 WPM | Stufe 1 | ok: 100 WPM etwa Sept. 2028 (b=0,46, low)
+Tag  71 Mo 2027-03-15 | 30 Min | Plan 29,5 Min, 8/8 erledigt | Zeit 29,1 Min | Tempo | Test 35 WPM 98 % | Tempo 36 WPM | Stufe 1 | ok: 100 WPM etwa Sept. 2028 (b=0,45, low)
+Tag  72 Di 2027-03-16 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 15,4 Min | Tempo | Test 40 WPM 99 %, Stufe 2 | Tempo 37 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,49, medium)
+Tag  73 Mi 2027-03-17 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,7 Min | Tempo | Test 37 WPM 97 % | Tempo 37 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,49, medium)
+Tag  74 Do 2027-03-18 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 14,7 Min | Tempo | Test 38 WPM 97 % | Tempo 37 WPM | Stufe 2 | ok: 100 WPM etwa Aug. 2028 (b=0,46, low)
+Tag  75 Fr 2027-03-19 | 10 Min (geändert) | Plan 11 Min, 5/5 erledigt | Zeit 9,6 Min | Tempo | Test 40 WPM 98 % | Tempo 38 WPM | Stufe 2 | ok: 100 WPM etwa Okt. 2028 (b=0,47, medium)
+         [Plan neu: tempo, 10 Min]
+Tag  76 Sa 2027-03-20 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,2 Min | Tempo | Test 41 WPM 99 % | Tempo 39 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,49, medium)
+Tag  77 So 2027-03-21 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 17,2 Min | Tempo | Test 38 WPM 97 % | Tempo 39 WPM | Stufe 2 | ok: 100 WPM etwa Juli 2028 (b=0,47, medium)
+Tag  78 Mo 2027-03-22 | kein Training
+Tag  79 Di 2027-03-23 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 20,5 Min | Tempo | Test 39 WPM 99 % | Tempo 39 WPM | Stufe 2 | ok: 100 WPM etwa Juli 2028 (b=0,47, medium)
+Tag  80 Mi 2027-03-24 | 30 Min | Plan 29,5 Min, 8/8 erledigt | Zeit 28,5 Min | Tempo | Test 39 WPM 97 % | Tempo 39 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,47, medium)
+Tag  81 Do 2027-03-25 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,9 Min | Tempo | Test 41 WPM 99 % | Tempo 40 WPM | Stufe 2 | ok: 100 WPM etwa Mai 2028 (b=0,47, medium)
+Tag  82 Fr 2027-03-26 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 20,5 Min | Tempo | Test 40 WPM 100 % | Tempo 39 WPM | Stufe 2 | ok: 100 WPM etwa Mai 2028 (b=0,47, medium)
+Tag  83 Sa 2027-03-27 | 30 Min (geändert) | Plan 25,5 Min, 10/10 erledigt | Zeit 25,9 Min | Tempo | Test 39 WPM 98 % | Tempo 40 WPM | Stufe 2 | ok: 100 WPM etwa Mai 2028 (b=0,47, medium)
+         [Plan neu: tempo, 30 Min]
+Tag  84 So 2027-03-28 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 11,2 Min | Tempo | Test 39 WPM 99 % | Tempo 40 WPM | Stufe 2 | ok: 100 WPM etwa Mai 2028 (b=0,47, medium)
+Tag  85 Mo 2027-03-29 | 15 Min (schlechter Tag) | Plan 16 Min, 6/6 erledigt | Zeit 18,9 Min | Tempo | Test 34 WPM 99 % | Tempo 39 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,47, medium)
+Tag  86 Di 2027-03-30 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16 Min | Tempo | Test 41 WPM 98 % | Tempo 39 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,47, medium)
+Tag  87 Mi 2027-03-31 | 30 Min (geändert) | Plan 28 Min, 8/8 erledigt | Zeit 27,5 Min | Tempo | Test 40 WPM 99 % | Tempo 39 WPM | Stufe 2 | ok: 100 WPM etwa Mai 2028 (b=0,46, medium)
+         [Plan neu: tempo, 30 Min]
+Tag  88 Do 2027-04-01 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,9 Min | Tempo | Test 37 WPM 97 % | Tempo 38 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,45, medium)
+Tag  89 Fr 2027-04-02 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 15,6 Min | Tempo | Test 40 WPM 98 % | Tempo 38 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,45, medium)
+Tag  90 Sa 2027-04-03 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 14,5 Min | Tempo | Test 44 WPM 99 % | Tempo 40 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,45, medium)
+Tag  91 So 2027-04-04 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,4 Min | Tempo | Test 43 WPM 98 % | Tempo 41 WPM | Stufe 2 | ok: 100 WPM etwa Juni 2028 (b=0,46, medium)
+Tag  92 Mo 2027-04-05 | 30 Min | Plan 29,5 Min, 8/8 erledigt | Zeit 29,1 Min | Tempo | Test 43 WPM 99 % | Tempo 41 WPM | Stufe 2 | ok: 100 WPM etwa Apr. 2028 (b=0,46, medium)
+Tag  93 Di 2027-04-06 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,3 Min | Tempo | Test 44 WPM 97 % | Tempo 43 WPM | Stufe 2 | ok: 100 WPM etwa Apr. 2028 (b=0,46, medium)
+Tag  94 Mi 2027-04-07 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 20,1 Min | Tempo | Test 43 WPM 99 % | Tempo 43 WPM | Stufe 2 | ok: 100 WPM etwa Mai 2028 (b=0,46, medium)
+Tag  95 Do 2027-04-08 | 20 Min (geändert) | Plan 19,5 Min, 8/8 erledigt | Zeit 19 Min | Tempo | Test 41 WPM 97 % | Tempo 43 WPM | Stufe 2 | ok: 100 WPM etwa Mai 2028 (b=0,46, medium)
+         [Plan neu: tempo, 20 Min]
+Tag  96 Fr 2027-04-09 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,8 Min | Tempo | Test 45 WPM 98 %, Stufe 3 | Tempo 43 WPM | Stufe 3 | ok: 100 WPM etwa Mai 2028 (b=0,46, medium)
+Tag  97 Sa 2027-04-10 | 30 Min (geändert) | Plan 29 Min, 10/10 erledigt | Zeit 28,2 Min | Tempo | Test 45 WPM 99 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Mai 2028 (b=0,46, medium)
+         [Plan neu: tempo, 30 Min]
+Tag  98 So 2027-04-11 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,9 Min | Tempo | Test 42 WPM 100 % | Tempo 43 WPM | Stufe 3 | ok: 100 WPM etwa Mai 2028 (b=0,46, medium)
+Tag  99 Mo 2027-04-12 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19 Min | Tempo | Test 46 WPM 99 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Mai 2028 (b=0,46, medium)
+Tag 100 Di 2027-04-13 | 10 Min (schlechter Tag) | Plan 10,5 Min, 6/6 erledigt | Zeit 12 Min | Tempo | Test 37 WPM 97 % | Tempo 43 WPM | Stufe 3 | ok: 100 WPM etwa Mai 2028 (b=0,46, medium)
+Tag 101 Mi 2027-04-14 | 30 Min | Plan 29,5 Min, 8/8 erledigt | Zeit 29,9 Min | Tempo | Test 40 WPM 98 % | Tempo 42 WPM | Stufe 3 | ok: 100 WPM etwa Mai 2028 (b=0,45, medium)
+Tag 102 Do 2027-04-15 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,3 Min | Tempo | Test 42 WPM 97 % | Tempo 41 WPM | Stufe 3 | ok: 100 WPM etwa Juni 2028 (b=0,45, medium)
+Tag 103 Fr 2027-04-16 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 14,9 Min | Tempo | Test 45 WPM 99 % | Tempo 42 WPM | Stufe 3 | ok: 100 WPM etwa Juni 2028 (b=0,45, medium)
+Tag 104 Sa 2027-04-17 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 17,7 Min | Tempo | Test 47 WPM 98 % | Tempo 42 WPM | Stufe 3 | ok: 100 WPM etwa Mai 2028 (b=0,45, medium)
+Tag 105 So 2027-04-18 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 15,7 Min | Tempo | Test 43 WPM 99 % | Tempo 43 WPM | Stufe 3 | ok: 100 WPM etwa Juni 2028 (b=0,45, medium)
+Tag 106 Mo 2027-04-19 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,5 Min | Tempo | Test 45 WPM 99 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Juli 2028 (b=0,45, medium)
+Tag 107 Di 2027-04-20 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,5 Min | Tempo | Test 43 WPM 98 % | Tempo 45 WPM | Stufe 3 | ok: 100 WPM etwa Juli 2028 (b=0,45, medium)
+Tag 108 Mi 2027-04-21 | 30 Min (geändert) | Plan 28,5 Min, 8/8 erledigt | Zeit 29,2 Min | Tempo | Test 42 WPM 99 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Juli 2028 (b=0,44, medium)
+         [Plan neu: tempo, 30 Min]
+Tag 109 Do 2027-04-22 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,1 Min | Tempo | Test 47 WPM 99 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Juli 2028 (b=0,44, medium)
+Tag 110 Fr 2027-04-23 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 19,3 Min | Tempo | Test 44 WPM 96 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Juni 2028 (b=0,44, medium)
+Tag 111 Sa 2027-04-24 | 30 Min (schlechter Tag) | Plan 29,5 Min, 8/8 erledigt | Zeit 32 Min | Tempo | Test 39 WPM 98 % | Tempo 43 WPM | Stufe 3 | ok: 100 WPM etwa Aug. 2028 (b=0,42, medium)
+Tag 112 So 2027-04-25 | 20 Min (geändert) | Plan 25,5 Min, 7/7 erledigt | Zeit 22,4 Min | Tempo | Test 46 WPM 97 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Juni 2028 (b=0,44, medium)
+         [Plan neu: tempo, 20 Min]
+Tag 113 Mo 2027-04-26 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,7 Min | Tempo | Test 44 WPM 99 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Juli 2028 (b=0,43, medium)
+Tag 114 Di 2027-04-27 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,1 Min | Tempo | Test 47 WPM 98 % | Tempo 44 WPM | Stufe 3 | ok: 100 WPM etwa Juli 2028 (b=0,43, medium)
+Tag 115 Mi 2027-04-28 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 18,9 Min | Tempo | Test 47 WPM 97 % | Tempo 45 WPM | Stufe 3 | ok: 100 WPM etwa Juli 2028 (b=0,44, medium)
+Tag 116 Do 2027-04-29 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 16,1 Min | Tempo | Test 44 WPM 99 % | Tempo 46 WPM | Stufe 3 | ok: 100 WPM etwa Aug. 2028 (b=0,43, medium)
+Tag 117 Fr 2027-04-30 | 20 Min | Plan 19,5 Min, 8/8 erledigt | Zeit 20 Min | Tempo | Test 46 WPM 98 % | Tempo 46 WPM | Stufe 3 | ok: 100 WPM etwa Aug. 2028 (b=0,43, medium)
+Tag 118 Sa 2027-05-01 | 10 Min | Plan 10,5 Min, 6/6 erledigt | Zeit 10,6 Min | Tempo | Test 45 WPM 98 % | Tempo 46 WPM | Stufe 3 | ok: 100 WPM etwa Sept. 2028 (b=0,43, medium)
+Tag 119 So 2027-05-02 | 15 Min (geändert) | Plan 14 Min, 6/6 erledigt | Zeit 13,3 Min | Tempo | Test 51 WPM 99 %, Stufe 4 | Tempo 47 WPM | Stufe 4 | ok: 100 WPM etwa Aug. 2028 (b=0,43, medium)
+         [Plan neu: tempo, 15 Min]
+Tag 120 Mo 2027-05-03 | 15 Min | Plan 16 Min, 6/6 erledigt | Zeit 15,9 Min | Tempo | Test 46 WPM 97 % | Tempo 46 WPM | Stufe 4 | ok: 100 WPM etwa Sept. 2028 (b=0,43, medium)

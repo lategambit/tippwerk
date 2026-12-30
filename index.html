@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Tippwerk: Zehnfingersystem lernen auf der deutschen Tastatur, kostenlos im Browser.">
+<title>Tippwerk</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app" class="app">
+  <header class="topbar">
+    <a class="brand" href="#heute" aria-label="Tippwerk Startseite"><span class="brand-mark" aria-hidden="true">Tw</span><span class="brand-name">Tippwerk</span></a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation"></nav>
+    <div class="topstat" id="topstat"></div>
+  </header>
+  <main id="view" class="view" tabindex="-1"><p class="loading">Tippwerk wird geladen …</p></main>
+</div>
+<textarea id="keysink" class="keysink" aria-hidden="true" tabindex="-1" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" inputmode="none"></textarea>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "tippwerk",
+  "private": true,
+  "description": "Touch-typing trainer for the German keyboard layout",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node dev/check-imports.mjs && node dev/check-texts.mjs && node dev/test-logic.mjs && node dev/test-plan.mjs && node dev/test-storage.mjs && node dev/test-journey.mjs && node dev/smoke.mjs"
+  }
+}
