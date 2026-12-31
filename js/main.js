@@ -6,6 +6,7 @@ import { store, today } from './storage.js';
 import { setSound } from './sound.js';
 import { summary } from './stats.js';
 import { dayProgress } from './plan.js';
+import { showKeyboardHint } from './kbhint.js';
 import { renderToday } from './view-today.js';
 import { renderCourse } from './view-course.js';
 import { renderTempo } from './view-tempo.js';
@@ -175,6 +176,7 @@ function boot() {
 
   for (const r of ROUTES) register(r.name, guarded(r.name, r.render));
   start(HOME);
+  try { showKeyboardHint(); } catch (e) { console.warn(e); }
 
   on('progress', updateTopstat);
 

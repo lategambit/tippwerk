@@ -5,6 +5,6 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "test": "node dev/check-imports.mjs && node dev/check-texts.mjs && node dev/test-logic.mjs && node dev/test-plan.mjs && node dev/test-storage.mjs && node dev/test-journey.mjs && node dev/smoke.mjs"
+    "test": "node dev/check-imports.mjs && node dev/check-texts.mjs && node dev/test-logic.mjs && node dev/test-plan.mjs && node dev/test-storage.mjs && node dev/test-kbhint.mjs && node dev/test-journey.mjs && node dev/smoke.mjs"
   }
 }
