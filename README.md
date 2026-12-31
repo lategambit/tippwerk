@@ -5,6 +5,8 @@
 A touch-typing trainer for the German keyboard layout. It runs in the browser, uses plain JavaScript
 modules and needs no build step and no dependencies. The user interface is in German.
 
+[Try it online](https://lategambit.github.io/tippwerk/)
+
 ## Features
 
 - A daily plan of 10, 15, 20 or 30 minutes, put together from your own results.
